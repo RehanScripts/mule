@@ -105,7 +105,7 @@ function bind() {
 
 const script = f => new Promise((ok, no) => { const s = document.createElement('script'); s.src = f; s.onload = ok; s.onerror = no; document.body.append(s); });
 async function start(saved) {
-  try { await Promise.all([script('ledger.js'), script('model.js')]); M = window.MODEL; db = UG.load(window.LEDGER, M); window.LEDGER = null; } catch (e) { $('view').innerHTML = '<p>The payment data did not load. Reload the page to try again.</p>'; console.error(e); return; }
+  try { await Promise.all([script('data/ledger.js'), script('data/model.js')]); M = window.MODEL; db = UG.load(window.LEDGER, M); window.LEDGER = null; } catch (e) { $('view').innerHTML = '<p>The payment data did not load. Reload the page to try again.</p>'; console.error(e); return; }
   index(); db.names = names; sample = db; let old = saved?.S; if (!old) try { old = JSON.parse(localStorage.getItem(KEY)); } catch { }
   if (old && Array.isArray(old.holds) && old.cfg) S = { ...blank(), ...old, cfg: { ...CFG, ...old.cfg } }; if (S.log.some(l => !l.h)) { let p = ''; for (const l of S.log) p = l.h = seal(p, l); }
   bind(); render(false); document.body.dataset.ready = 1;

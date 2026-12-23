@@ -1,4 +1,4 @@
-/* UniGraph engine. Runs fully in the browser on the synthetic ledger in ledger.js.
+/* UniGraph engine. Runs fully in the browser on the synthetic ledger in data/ledger.js.
    Same rules as trace.py, network.py and console.py in the Python prototype. */
 (function (root) {
   const HOLD_MIN = 10, WINDOW_H = 56, EPS = 1;
