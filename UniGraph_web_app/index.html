@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UniGraph AML workstation</title>
+<meta name="claude:search" content="UniGraph is a working anti-money-laundering workstation for tracing stolen money through mule accounts. An analyst works a priority queue, opens case files with fund trails, reviews alerts and requests holds that an approver signs off. It has a dark sidebar, dense sortable tables, a hold register and an audit log. All data is synthetic. Similar to a fraud case management system or transaction monitoring console.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+<aside class="side" id="side"><div class="brand"><svg viewBox="0 0 20 20" aria-hidden="true" style="width:20px;height:20px;flex:none"><path d="M4 4v7a6 6 0 0 0 12 0V4M4 4h.01M16 4h.01M10 17v-6"/><circle cx="4" cy="4" r="1.6" fill="currentColor"/><circle cx="16" cy="4" r="1.6" fill="currentColor"/><circle cx="10" cy="10" r="1.6" fill="currentColor"/></svg><span>UniGraph</span></div><nav id="nav" aria-label="Main"></nav><footer>Prototype on synthetic data. No real accounts or people.</footer></aside>
+<header class="topb">
+<button class="icb" id="menu" aria-label="Open menu"><svg class="ic" viewBox="0 0 20 20"><path d="M3 5h14M3 10h14M3 15h14"/></svg></button>
+<div class="find"><input id="find" type="search" placeholder="Search account, case or payment ID" aria-label="Search account, case or payment ID" autocomplete="off"><ul id="hits" hidden></ul></div>
+<div class="clock"><span id="clock" aria-live="off"></span><button id="play" aria-pressed="false">Run clock</button><button id="p10" class="wide">+10 min</button><button id="p60" class="wide">+1 h</button></div>
+<select id="role" aria-label="Your role"><option>Analyst</option><option>Approver</option></select>
+</header>
+<main id="main" tabindex="-1"><div class="page" id="view"><p class="soft">Loading 1,89,793 payments…</p></div></main>
+</div>
+<dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>
+<script src="engine.js"></script>
+<script src="import.js"></script>
+<script src="app.js"></script>
+<script src="views.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>
