@@ -1,0 +1,26 @@
+[
+ {
+  "ledger": 101,
+  "loops_with_order_check": 75,
+  "loops_without_order_check": 83,
+  "inside_one_ring_with": 40,
+  "inside_one_ring_without": 40,
+  "missed_by_order_check": 0
+ },
+ {
+  "ledger": 102,
+  "loops_with_order_check": 85,
+  "loops_without_order_check": 93,
+  "inside_one_ring_with": 47,
+  "inside_one_ring_without": 47,
+  "missed_by_order_check": 0
+ },
+ {
+  "ledger": 103,
+  "loops_with_order_check": 76,
+  "loops_without_order_check": 83,
+  "inside_one_ring_with": 38,
+  "inside_one_ring_without": 38,
+  "missed_by_order_check": 0
+ }
+]

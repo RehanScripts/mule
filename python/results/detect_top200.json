@@ -1,0 +1,20 @@
+[
+ {
+  "ledger": 101,
+  "mules": 338,
+  "top200_mule": 200,
+  "first_non_mule_rank": 314
+ },
+ {
+  "ledger": 102,
+  "mules": 359,
+  "top200_mule": 200,
+  "first_non_mule_rank": 327
+ },
+ {
+  "ledger": 103,
+  "mules": 321,
+  "top200_mule": 200,
+  "first_non_mule_rank": 268
+ }
+]
