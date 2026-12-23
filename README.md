@@ -2,6 +2,12 @@
   <img src="docs/images/banner.png" alt="UniGraph: every rupee has a trail, we follow it" width="100%">
 </p>
 
+<h3 align="center">
+  <a href="https://rehanscripts.github.io/mule/web/"><img src="https://img.shields.io/badge/Open_the_live_prototype-2456b4?style=for-the-badge" alt="Open the live prototype" height="42"></a>
+  <br>
+  <a href="https://rehanscripts.github.io/mule/web/">https://rehanscripts.github.io/mule/web/</a>
+</h3>
+
 <p align="center">
   <img src="https://img.shields.io/badge/TechFiesta_2027-FinTech_FT--04-2456b4" alt="TechFiesta 2027, FinTech FT-04">
   <img src="https://img.shields.io/badge/tests-8-2e7d4f" alt="8 automated tests">
@@ -10,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://rehanscripts.github.io/mule/"><b>Live demo</b></a> ·
+  <a href="#see-it-work">Demo</a> ·
   <a href="#key-features">Features</a> ·
   <a href="#architecture">Architecture</a> ·
   <a href="#results">Results</a> ·
@@ -122,7 +128,9 @@ The full method, its assumptions and its limits are in [How UniGraph works](docs
 
 ## Quick start
 
-You only need Python and a browser:
+**Fastest way:** open the [live prototype](https://rehanscripts.github.io/mule/web/). There is nothing to install.
+
+To run it on your computer, you only need Python and a browser:
 
 ```bash
 git clone https://github.com/RehanScripts/mule.git
