@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="#see-it-work">Demo</a> ·
+  <a href="https://rehanscripts.github.io/mule/"><b>Live demo</b></a> ·
   <a href="#key-features">Features</a> ·
   <a href="#architecture">Architecture</a> ·
   <a href="#results">Results</a> ·
